@@ -1,0 +1,10 @@
+# Core — always required
+pymupdf>=1.23.0
+python-pptx>=0.6.23
+google-generativeai>=0.5.0
+
+# RAG vector retrieval — optional but recommended
+# Falls back to keyword overlap if not installed
+sentence-transformers>=2.7.0
+faiss-cpu>=1.8.0
+torch>=2.2.0
